@@ -5,8 +5,8 @@ import WhatsAppFloat from '../../components/WhatsAppFloat';
 import { LOCATION, WA_URL, pageMeta } from '../../lib/site';
 
 export const metadata = pageMeta({
-  title: 'About Nopee Project',
-  description: 'Nopee Project is a small, hands-on IT team based in Green Lake City, Puri, Jakarta Barat. We build and operate the systems we sell.',
+  title: 'Tentang Nopee Project',
+  description: 'Nopee Project adalah tim IT kecil yang hands-on, berbasis di Green Lake City, Puri, Jakarta Barat. Kami membangun dan mengoperasikan sistem yang kami jual.',
   path: '/about',
 });
 
@@ -15,22 +15,22 @@ export default function AboutPage() {
     <>
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Home</Link> / About</p>
+        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Tentang</p>
         <section>
-          <h1>About Nopee Project</h1>
-          <p>Nopee Project is not a big company. It is MiBeng and his staff — a small team that designs, builds, and supports IT systems for businesses.</p>
-          <p>We are based in {LOCATION}.</p>
-          <p>Our approach is hands-on: we work directly with the people who will use the system, we build it, install it, and stay around to keep it running. We do not hand over a system and disappear.</p>
-          <p>We also run our own systems. The factory system we offer — production logging, sales and stock, CCTV pack counting, sensors, and accounting — is the system we built and use in our own ice factory every day. That is why we can stand behind it.</p>
+          <h1>Tentang Nopee Project</h1>
+          <p>Nopee Project bukan perusahaan besar. Ini adalah MiBeng dan stafnya — tim kecil yang merancang, membangun, dan mendukung sistem IT untuk bisnis.</p>
+          <p>Kami berbasis di {LOCATION}.</p>
+          <p>Pendekatan kami hands-on: kami bekerja langsung dengan orang yang akan memakai sistem, kami membangunnya, memasangnya, dan tetap mendampingi agar terus berjalan. Kami tidak menyerahkan sistem lalu menghilang.</p>
+          <p>Kami juga menjalankan sistem kami sendiri. Sistem pabrik yang kami tawarkan — pencatatan produksi, penjualan dan stok, penghitungan pack dengan CCTV, sensor, dan akuntansi — adalah sistem yang kami bangun dan pakai di pabrik es kami sendiri setiap hari. Karena itu kami bisa mempertanggungjawabkannya.</p>
         </section>
         <section>
-          <h2>What we do</h2>
-          <p>Software development, websites and digital platforms, hardware and IT infrastructure, networks, cloud and servers, managed IT, data and business solutions, IT consulting, and smart factory systems. <Link href="/services" className="link">See all services &rarr;</Link></p>
+          <h2>Apa yang kami kerjakan</h2>
+          <p>Pengembangan perangkat lunak, website dan platform digital, hardware dan infrastruktur IT, jaringan, cloud dan server, layanan IT terkelola, solusi data dan bisnis, konsultasi IT, dan sistem smart factory. <Link href="/services" className="link">Lihat semua layanan &rarr;</Link></p>
         </section>
         <div className="cta">
-          <h2>Work with us</h2>
-          <p>Message us on WhatsApp and tell us what you need.</p>
-          <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a>
+          <h2>Bekerja sama dengan kami</h2>
+          <p>Hubungi kami via WhatsApp dan ceritakan kebutuhan Anda.</p>
+          <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
         </div>
       </main>
       <Footer />

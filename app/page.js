@@ -6,8 +6,8 @@ import JsonLd from '../components/JsonLd';
 import { SERVICES, SITE_URL, WA_URL, LOCATION, pageMeta } from '../lib/site';
 
 export const metadata = pageMeta({
-  title: 'Nopee Project — IT Services in Jakarta Barat',
-  description: 'IT services in Jakarta Barat: software development, websites, hardware, networks, cloud & servers, managed IT, data solutions, consulting, and smart factory systems — built by a small, hands-on team.',
+  title: 'Nopee Project — Layanan IT di Jakarta Barat',
+  description: 'Layanan IT di Jakarta Barat: pengembangan perangkat lunak, website, hardware, jaringan, cloud & server, layanan IT terkelola, solusi data, konsultasi, dan sistem smart factory — dibangun oleh tim kecil yang hands-on.',
   path: '/',
 });
 
@@ -16,7 +16,7 @@ const localBusiness = {
   '@type': 'ProfessionalService',
   name: 'Nopee Project',
   url: SITE_URL,
-  description: 'IT services: software development, websites, hardware, networks, cloud & servers, managed IT, data solutions, consulting, and smart factory systems.',
+  description: 'Layanan IT: pengembangan perangkat lunak, website, hardware, jaringan, cloud & server, layanan IT terkelola, solusi data, konsultasi, dan sistem smart factory.',
   address: { '@type': 'PostalAddress', addressLocality: 'Puri, Jakarta Barat', addressRegion: 'Jakarta Barat', addressCountry: 'ID' },
   areaServed: 'Jakarta Barat',
 };
@@ -29,23 +29,23 @@ export default function HomePage() {
       <main>
         <section className="hero">
           <div className="wrap">
-            <h1>IT Services for <span>Growing Businesses</span></h1>
-            <p>Software, websites, hardware, networks, cloud, and factory systems — designed, built, and supported by a small team that runs its own systems live.</p>
-            <Link href="/services" className="btn">Our Services</Link>
-            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a>
-            <div className="hero-img"><img src="/hero-dashboard.webp" alt="Nopee Project systems dashboard" width="1600" height="900" /></div>
+            <h1>Layanan IT untuk <span>Bisnis yang Bertumbuh</span></h1>
+            <p>Perangkat lunak, website, hardware, jaringan, cloud, dan sistem pabrik — dirancang, dibangun, dan didukung oleh tim kecil yang menjalankan sistemnya sendiri secara langsung.</p>
+            <Link href="/services" className="btn">Layanan Kami</Link>
+            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
+            <div className="hero-img"><img src="/hero-dashboard.webp" alt="Dashboard sistem Nopee Project" width="1600" height="900" /></div>
           </div>
         </section>
         <section>
           <div className="wrap">
-            <h2>What We Do</h2>
-            <p>We are a small IT team based in {LOCATION}. We build and look after the technology businesses depend on — from the first plan to daily support — and we use the same kind of systems in our own factory.</p>
+            <h2>Apa yang Kami Kerjakan</h2>
+            <p>Kami adalah tim IT kecil yang berbasis di {LOCATION}. Kami membangun dan merawat teknologi yang diandalkan bisnis — dari perencanaan awal sampai dukungan harian — dan kami memakai sistem yang sama di pabrik kami sendiri.</p>
             <div className="grid">
               {SERVICES.map((s) => (
                 <article className="card" key={s.slug}>
                   <h3>{s.name}</h3>
                   <p>{s.short}</p>
-                  <Link href={`/services/${s.slug}`} className="link">Learn more &rarr;</Link>
+                  <Link href={`/services/${s.slug}`} className="link">Pelajari lebih lanjut &rarr;</Link>
                 </article>
               ))}
             </div>
@@ -53,44 +53,44 @@ export default function HomePage() {
         </section>
         <section>
           <div className="wrap">
-            <h2>Case Study: Smart Factory Systems</h2>
+            <h2>Studi Kasus: Sistem Smart Factory</h2>
             <div className="case-study">
-              <img src="/smart-factory.webp" alt="Ice factory production floor with pack counting and sensor monitoring" width="1600" height="900" />
+              <img src="/smart-factory.webp" alt="Lantai produksi pabrik es dengan penghitungan pack dan monitoring sensor" width="1600" height="900" />
               <div>
-                <h3>Our own ice factory, fully digital</h3>
-                <p>We built the complete digital system for our own ice factory — production logging, sales and stock, CCTV pack counting, water-sensor monitoring, and accounting. We sell that system, not ice.</p>
-                <p>Production, stock, sensors, and reporting, connected in one place — proven in daily operation, not just on paper.</p>
-                <Link href="/solutions/smart-factory" className="link">See how it works &rarr;</Link>
+                <h3>Pabrik es kami sendiri, sepenuhnya digital</h3>
+                <p>Kami membangun sistem digital lengkap untuk pabrik es kami sendiri — pencatatan produksi, penjualan dan stok, penghitungan pack dengan CCTV, monitoring sensor air, dan akuntansi. Yang kami jual adalah sistemnya, bukan esnya.</p>
+                <p>Produksi, stok, sensor, dan pelaporan, terhubung dalam satu tempat — terbukti dalam operasional sehari-hari, bukan hanya di atas kertas.</p>
+                <Link href="/solutions/smart-factory" className="link">Lihat cara kerjanya &rarr;</Link>
               </div>
             </div>
           </div>
         </section>
         <section>
           <div className="wrap">
-            <h2>Why Work With Us</h2>
+            <h2>Kenapa Bekerja Sama dengan Kami</h2>
             <div className="grid">
-              <div className="card"><h3>Small team, direct contact</h3><p>No layers, no account managers. You talk to the people who build and support your system.</p></div>
-              <div className="card"><h3>Hands-on, not just advice</h3><p>We design, build, install, and maintain — and we keep supporting the system after launch.</p></div>
-              <div className="card"><h3>Proven in our own factory</h3><p>Our factory systems run in daily operation, so we know what works in the real world.</p></div>
+              <div className="card"><h3>Tim kecil, kontak langsung</h3><p>Tanpa lapisan, tanpa account manager. Anda berbicara langsung dengan orang yang membangun dan mendukung sistem Anda.</p></div>
+              <div className="card"><h3>Hands-on, bukan sekadar saran</h3><p>Kami merancang, membangun, memasang, dan merawat — dan terus mendukung sistem setelah peluncuran.</p></div>
+              <div className="card"><h3>Terbukti di pabrik kami sendiri</h3><p>Sistem pabrik kami berjalan dalam operasional sehari-hari, jadi kami tahu apa yang berhasil di dunia nyata.</p></div>
             </div>
           </div>
         </section>
         <section>
           <div className="wrap">
-            <h2>How We Work</h2>
+            <h2>Cara Kami Bekerja</h2>
             <div className="steps">
-              <div className="step"><h3>1. Consult</h3><p>We listen first: what you need, what you already have, and what success looks like.</p></div>
-              <div className="step"><h3>2. Design</h3><p>We plan the system, architecture, and steps before anything is built.</p></div>
-              <div className="step"><h3>3. Build</h3><p>We develop, install, configure, and test the system with you.</p></div>
-              <div className="step"><h3>4. Support</h3><p>We monitor, maintain, and help your team use it — under a managed service contract if you want.</p></div>
+              <div className="step"><h3>1. Konsultasi</h3><p>Kami mendengarkan dulu: apa yang Anda butuhkan, apa yang sudah Anda miliki, dan seperti apa hasil yang diinginkan.</p></div>
+              <div className="step"><h3>2. Desain</h3><p>Kami merencanakan sistem, arsitektur, dan langkah-langkahnya sebelum ada yang dibangun.</p></div>
+              <div className="step"><h3>3. Pembangunan</h3><p>Kami mengembangkan, memasang, mengonfigurasi, dan menguji sistem bersama Anda.</p></div>
+              <div className="step"><h3>4. Dukungan</h3><p>Kami memonitor, merawat, dan membantu tim Anda menggunakannya — dengan kontrak layanan terkelola jika Anda mau.</p></div>
             </div>
           </div>
         </section>
         <div className="wrap">
           <div className="cta">
-            <h2>Tell us what you need</h2>
-            <p>Based in {LOCATION}. Message us on WhatsApp and we will reply with the next step.</p>
-            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a>
+            <h2>Ceritakan kebutuhan Anda</h2>
+            <p>Berkantor di {LOCATION}. Hubungi kami via WhatsApp dan kami akan membalas dengan langkah selanjutnya.</p>
+            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
           </div>
         </div>
       </main>

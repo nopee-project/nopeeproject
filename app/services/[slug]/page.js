@@ -14,7 +14,7 @@ export function generateMetadata({ params }) {
   if (!s) return {};
   return pageMeta({
     title: s.name,
-    description: `${s.name} by Nopee Project in Jakarta Barat — ${s.short}`,
+    description: `${s.name} oleh Nopee Project di Jakarta Barat — ${s.short}`,
     path: `/services/${s.slug}`,
   });
 }
@@ -35,32 +35,32 @@ export default function ServicePage({ params }) {
       <JsonLd data={jsonLd} />
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Home</Link> / <Link href="/services">Services</Link> / {s.name}</p>
+        <p className="breadcrumbs"><Link href="/">Beranda</Link> / <Link href="/services">Layanan</Link> / {s.name}</p>
         <section>
           <h1>{s.name}</h1>
           <p>{s.intro}</p>
           <p>{s.body}</p>
-          <h2>What&rsquo;s included</h2>
+          <h2>Yang termasuk</h2>
           <ul className="checklist">
             {s.bullets.map((b) => <li key={b}>{b}</li>)}
           </ul>
         </section>
         <section>
-          <h2>Other services</h2>
+          <h2>Layanan lainnya</h2>
           <div className="grid">
             {SERVICES.filter((x) => x.slug !== s.slug).slice(0, 3).map((x) => (
               <article className="card" key={x.slug}>
                 <h3>{x.name}</h3>
                 <p>{x.short}</p>
-                <Link href={`/services/${x.slug}`} className="link">Learn more &rarr;</Link>
+                <Link href={`/services/${x.slug}`} className="link">Pelajari lebih lanjut &rarr;</Link>
               </article>
             ))}
           </div>
         </section>
         <div className="cta">
-          <h2>Need {s.name}?</h2>
-          <p>Message us on WhatsApp and tell us what you need.</p>
-          <a href={whatsappUrl(`Hello Nopee Project, I need help with ${s.name}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a>
+          <h2>Butuh {s.name}?</h2>
+          <p>Hubungi kami via WhatsApp dan ceritakan kebutuhan Anda.</p>
+          <a href={whatsappUrl(`Halo Nopee Project, saya butuh bantuan untuk ${s.name}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
         </div>
       </main>
       <Footer />

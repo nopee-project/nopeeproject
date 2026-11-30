@@ -6,8 +6,8 @@ import ContactForm from '../../components/ContactForm';
 import { LOCATION, WA_URL, pageMeta } from '../../lib/site';
 
 export const metadata = pageMeta({
-  title: 'Contact Nopee Project',
-  description: 'Contact Nopee Project in Green Lake City, Puri, Jakarta Barat — message us on WhatsApp about software, websites, hardware, networks, cloud, managed IT, or smart factory systems.',
+  title: 'Hubungi Nopee Project',
+  description: 'Hubungi Nopee Project di Green Lake City, Puri, Jakarta Barat — hubungi kami via WhatsApp tentang perangkat lunak, website, hardware, jaringan, cloud, layanan IT terkelola, atau sistem smart factory.',
   path: '/contact',
 });
 
@@ -16,16 +16,16 @@ export default function ContactPage() {
     <>
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Home</Link> / Contact</p>
+        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Kontak</p>
         <section>
-          <h1>Contact Nopee Project</h1>
-          <p>Based in {LOCATION}.</p>
-          <p>The fastest way to reach us is WhatsApp. Tell us what you need and we will reply with the next step.</p>
-          <p><a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a></p>
+          <h1>Hubungi Nopee Project</h1>
+          <p>Berkantor di {LOCATION}.</p>
+          <p>Cara tercepat menghubungi kami adalah WhatsApp. Ceritakan kebutuhan Anda dan kami akan membalas dengan langkah selanjutnya.</p>
+          <p><a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a></p>
         </section>
         <section>
-          <h2>Send a message</h2>
-          <p>Fill in the form — it opens WhatsApp with your message ready to send. No account or email needed.</p>
+          <h2>Kirim pesan</h2>
+          <p>Isi formulir — pesan Anda akan terbuka di WhatsApp dan siap dikirim. Tidak perlu akun atau email.</p>
           <ContactForm />
         </section>
       </main>

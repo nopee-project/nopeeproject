@@ -8,12 +8,12 @@ export default function Header() {
     <header className="site-header">
       <div className="wrap header-inner">
         <Link href="/" className="brand"><img src="/logo.webp" alt="Nopee Project logo" width="40" height="40" />Nopee Project</Link>
-        <nav aria-label="Main navigation">
-          <Link href="/">Home</Link>
-          <Link href="/services">Services</Link>
+        <nav aria-label="Navigasi utama">
+          <Link href="/">Beranda</Link>
+          <Link href="/services">Layanan</Link>
           <Link href="/solutions/smart-factory">Smart Factory</Link>
-          <Link href="/about">About</Link>
-          <Link href="/contact">Contact</Link>
+          <Link href="/about">Tentang</Link>
+          <Link href="/contact">Kontak</Link>
           <a href={WA_URL} target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </nav>
       </div>

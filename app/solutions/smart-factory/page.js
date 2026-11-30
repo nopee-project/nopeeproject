@@ -6,8 +6,8 @@ import JsonLd from '../../../components/JsonLd';
 import { SITE_URL, WA_URL, whatsappUrl, pageMeta } from '../../../lib/site';
 
 export const metadata = pageMeta({
-  title: 'Smart Factory System — Ice Factory Case Study',
-  description: 'The smart factory system Nopee Project built and runs in its own ice factory: production logging, sales & stock, CCTV pack counting, water-sensor monitoring, and accounting/ERP.',
+  title: 'Sistem Smart Factory — Studi Kasus Pabrik Es',
+  description: 'Sistem smart factory yang dibangun dan dijalankan Nopee Project di pabrik esnya sendiri: pencatatan produksi, penjualan & stok, penghitungan pack dengan CCTV, monitoring sensor air, dan akuntansi/ERP.',
   path: '/solutions/smart-factory',
 });
 
@@ -15,7 +15,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Smart Factory & Industrial IoT',
-  description: 'Factory systems with production logging, sales & stock tracking, CCTV pack counting, sensor monitoring, dashboards, and ERP integration.',
+  description: 'Sistem pabrik dengan pencatatan produksi, pelacakan penjualan & stok, penghitungan pack dengan CCTV, monitoring sensor, dashboard, dan integrasi ERP.',
   provider: { '@type': 'ProfessionalService', name: 'Nopee Project', url: SITE_URL },
   areaServed: 'Jakarta Barat',
 };
@@ -26,34 +26,34 @@ export default function SmartFactoryPage() {
       <JsonLd data={jsonLd} />
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Home</Link> / Smart Factory</p>
+        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Smart Factory</p>
         <section>
-          <h1>Smart Factory System — Built and Run in Our Own Ice Factory</h1>
-          <p>We do not just advise factories on technology. We built the complete digital system for our own ice factory, and we run it every day. That is the system we offer to other factories.</p>
-          <p>We sell the system, not ice. If your factory needs production, stock, sensors, and reporting connected in one place, this is what we build.</p>
-          <div className="hero-img"><img src="/smart-factory.webp" alt="Ice factory production floor with pack counting and sensor monitoring" width="1600" height="900" /></div>
+          <h1>Sistem Smart Factory — Dibangun dan Dijalankan di Pabrik Es Kami Sendiri</h1>
+          <p>Kami tidak hanya memberi saran teknologi untuk pabrik. Kami membangun sistem digital lengkap untuk pabrik es kami sendiri, dan menjalankannya setiap hari. Sistem itulah yang kami tawarkan ke pabrik lain.</p>
+          <p>Yang kami jual adalah sistemnya, bukan esnya. Jika pabrik Anda membutuhkan produksi, stok, sensor, dan pelaporan yang terhubung dalam satu tempat, inilah yang kami bangun.</p>
+          <div className="hero-img"><img src="/smart-factory.webp" alt="Lantai produksi pabrik es dengan penghitungan pack dan monitoring sensor" width="1600" height="900" /></div>
         </section>
         <section>
-          <h2>What the system does</h2>
+          <h2>Apa yang dilakukan sistem ini</h2>
           <ul className="checklist">
-            <li><strong>Production logging app</strong> — operators log production by shift and size, with the system checking for duplicates and mistakes.</li>
-            <li><strong>Sales and stock tracking</strong> — sales logged by shift, with stock calculated from production and sales.</li>
-            <li><strong>CCTV pack counting</strong> — cameras count finished packs as they come off the sealer, so counts come from the floor, not from memory.</li>
-            <li><strong>Water-level sensor monitoring</strong> — sensors watch water levels so problems are spotted early.</li>
-            <li><strong>Accounting and ERP</strong> — production and sales data feed into accounting, so the business picture stays up to date.</li>
-            <li><strong>Dashboards and reports</strong> — daily totals, per-size breakdowns, and checks that compare production against sales input.</li>
+            <li><strong>Aplikasi pencatatan produksi</strong> — operator mencatat produksi per shift dan ukuran, dengan sistem yang memeriksa duplikasi dan kesalahan.</li>
+            <li><strong>Pelacakan penjualan dan stok</strong> — penjualan dicatat per shift, dengan stok yang dihitung dari produksi dan penjualan.</li>
+            <li><strong>Penghitungan pack dengan CCTV</strong> — kamera menghitung pack jadi saat keluar dari sealer, jadi hitungan berasal dari lantai produksi, bukan dari ingatan.</li>
+            <li><strong>Monitoring sensor level air</strong> — sensor memantau level air sehingga masalah terdeteksi lebih awal.</li>
+            <li><strong>Akuntansi dan ERP</strong> — data produksi dan penjualan masuk ke akuntansi, sehingga gambaran bisnis selalu terbaru.</li>
+            <li><strong>Dashboard dan laporan</strong> — total harian, rincian per ukuran, dan pengecekan yang membandingkan produksi dengan input penjualan.</li>
           </ul>
         </section>
         <section>
-          <h2>Why it matters for your factory</h2>
-          <p>When production, sales, stock, and sensors live in separate places, nobody knows the real numbers. One connected system means fewer errors, faster checks, and decisions based on what actually happened on the floor.</p>
-          <p>Because we run this system ourselves, we know where it breaks, what operators actually use, and what to fix first.</p>
+          <h2>Kenapa ini penting untuk pabrik Anda</h2>
+          <p>Ketika produksi, penjualan, stok, dan sensor berada di tempat yang terpisah, tidak ada yang tahu angka sebenarnya. Satu sistem yang terhubung berarti lebih sedikit kesalahan, pengecekan lebih cepat, dan keputusan berdasarkan apa yang benar-benar terjadi di lantai produksi.</p>
+          <p>Karena kami menjalankan sistem ini sendiri, kami tahu di mana sistem ini bermasalah, apa yang benar-benar dipakai operator, dan apa yang harus diperbaiki dulu.</p>
         </section>
         <div className="cta">
-          <h2>Want a system like this for your factory?</h2>
-          <p>Tell us what your factory produces and how you track it today.</p>
-          <a href={whatsappUrl('Hello Nopee Project, I want a smart factory system for my factory.')} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a>
-          <p><Link href="/services/smart-factory" className="btn btn-outline">Smart Factory Service</Link></p>
+          <h2>Ingin sistem seperti ini untuk pabrik Anda?</h2>
+          <p>Ceritakan apa yang diproduksi pabrik Anda dan bagaimana Anda melacaknya hari ini.</p>
+          <a href={whatsappUrl('Halo Nopee Project, saya ingin sistem smart factory untuk pabrik saya.')} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
+          <p><Link href="/services/smart-factory" className="btn btn-outline">Layanan Smart Factory</Link></p>
         </div>
       </main>
       <Footer />
