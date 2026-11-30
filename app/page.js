@@ -29,10 +29,11 @@ export default function HomePage() {
       <main>
         <section className="hero">
           <div className="wrap">
-            <h1>IT Services for Growing Businesses</h1>
+            <h1>IT Services for <span>Growing Businesses</span></h1>
             <p>Software, websites, hardware, networks, cloud, and factory systems — designed, built, and supported by a small team that runs its own systems live.</p>
             <Link href="/services" className="btn">Our Services</Link>
             <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat on WhatsApp</a>
+            <div className="hero-img"><img src="/hero-dashboard.webp" alt="Nopee Project systems dashboard" width="1600" height="900" /></div>
           </div>
         </section>
         <section>
@@ -52,8 +53,16 @@ export default function HomePage() {
         </section>
         <section>
           <div className="wrap">
-            <h2>Our Flagship: Smart Factory Systems</h2>
-            <p>We built the complete digital system for our own ice factory — production logging, sales and stock, CCTV pack counting, water-sensor monitoring, and accounting. We sell that system, not ice. <Link href="/solutions/smart-factory" className="link">See how it works &rarr;</Link></p>
+            <h2>Case Study: Smart Factory Systems</h2>
+            <div className="case-study">
+              <img src="/smart-factory.webp" alt="Ice factory production floor with pack counting and sensor monitoring" width="1600" height="900" />
+              <div>
+                <h3>Our own ice factory, fully digital</h3>
+                <p>We built the complete digital system for our own ice factory — production logging, sales and stock, CCTV pack counting, water-sensor monitoring, and accounting. We sell that system, not ice.</p>
+                <p>Production, stock, sensors, and reporting, connected in one place — proven in daily operation, not just on paper.</p>
+                <Link href="/solutions/smart-factory" className="link">See how it works &rarr;</Link>
+              </div>
+            </div>
           </div>
         </section>
         <section>

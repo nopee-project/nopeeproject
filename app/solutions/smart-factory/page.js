@@ -31,6 +31,7 @@ export default function SmartFactoryPage() {
           <h1>Smart Factory System — Built and Run in Our Own Ice Factory</h1>
           <p>We do not just advise factories on technology. We built the complete digital system for our own ice factory, and we run it every day. That is the system we offer to other factories.</p>
           <p>We sell the system, not ice. If your factory needs production, stock, sensors, and reporting connected in one place, this is what we build.</p>
+          <div className="hero-img"><img src="/smart-factory.webp" alt="Ice factory production floor with pack counting and sensor monitoring" width="1600" height="900" /></div>
         </section>
         <section>
           <h2>What the system does</h2>
