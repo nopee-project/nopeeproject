@@ -89,7 +89,7 @@ export default function HomePage() {
         <div className="wrap">
           <div className="cta">
             <h2>Ceritakan kebutuhan Anda</h2>
-            <p>Berkantor di {LOCATION}. Hubungi kami via WhatsApp dan kami akan membalas dengan langkah selanjutnya.</p>
+            <p>Berlokasi di {LOCATION}. Hubungi kami via WhatsApp dan kami akan membalas dengan langkah selanjutnya.</p>
             <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
           </div>
         </div>

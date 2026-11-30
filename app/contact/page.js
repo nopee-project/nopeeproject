@@ -19,7 +19,7 @@ export default function ContactPage() {
         <p className="breadcrumbs"><Link href="/">Beranda</Link> / Kontak</p>
         <section>
           <h1>Hubungi Nopee Project</h1>
-          <p>Berkantor di {LOCATION}.</p>
+          <p>Berlokasi di {LOCATION}.</p>
           <p>Cara tercepat menghubungi kami adalah WhatsApp. Ceritakan kebutuhan Anda dan kami akan membalas dengan langkah selanjutnya.</p>
           <p><a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a></p>
         </section>
