@@ -26,7 +26,6 @@ export default function SmartFactoryPage() {
       <JsonLd data={jsonLd} />
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Smart Factory</p>
         <section>
           <h1>Sistem Smart Factory — Dibangun dan Dijalankan di Pabrik Es Kami Sendiri</h1>
           <p>Kami tidak hanya memberi saran teknologi untuk pabrik. Kami membangun sistem digital lengkap untuk pabrik es kami sendiri, dan menjalankannya setiap hari. Sistem itulah yang kami tawarkan ke pabrik lain.</p>
@@ -52,7 +51,7 @@ export default function SmartFactoryPage() {
         <div className="cta">
           <h2>Ingin sistem seperti ini untuk pabrik Anda?</h2>
           <p>Ceritakan apa yang diproduksi pabrik Anda dan bagaimana Anda melacaknya hari ini.</p>
-          <a href={whatsappUrl('Halo Nopee Project, saya ingin sistem smart factory untuk pabrik saya.')} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
+          <a href={whatsappUrl('Halo Nopee Project, saya ingin sistem smart factory untuk pabrik saya.')} target="_blank" rel="noopener noreferrer" className="btn">Chat WhatsApp</a>
           <p><Link href="/services/smart-factory" className="btn btn-outline">Layanan Smart Factory</Link></p>
         </div>
       </main>

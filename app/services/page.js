@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import ServiceCard from '../../components/ServiceCard';
 import WhatsAppFloat from '../../components/WhatsAppFloat';
 import { SERVICES, WA_URL, pageMeta } from '../../lib/site';
 
@@ -15,24 +16,19 @@ export default function ServicesPage() {
     <>
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Layanan</p>
         <section>
           <h1>Layanan IT Kami</h1>
           <p>Dari perangkat lunak dan website sampai jaringan, server, dan sistem pabrik — semua layanan dikerjakan oleh tim kecil yang sama dan hands-on.</p>
           <div className="grid">
             {SERVICES.map((s) => (
-              <article className="card" key={s.slug}>
-                <h3>{s.name}</h3>
-                <p>{s.short}</p>
-                <Link href={`/services/${s.slug}`} className="link">Pelajari lebih lanjut &rarr;</Link>
-              </article>
+              <ServiceCard key={s.slug} service={s} />
             ))}
           </div>
         </section>
         <div className="cta">
           <h2>Belum yakin layanan mana yang Anda butuhkan?</h2>
           <p>Ceritakan apa yang ingin Anda capai, dan kami akan mengarahkan Anda ke layanan yang tepat.</p>
-          <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
+          <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn">Chat WhatsApp</a>
         </div>
       </main>
       <Footer />

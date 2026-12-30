@@ -15,7 +15,6 @@ export default function AboutPage() {
     <>
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Tentang</p>
         <section>
           <h1>Tentang Nopee Project</h1>
           <p>Nopee Project bukan perusahaan besar. Ini adalah MiBeng dan stafnya — tim kecil yang merancang, membangun, dan mendukung sistem IT untuk bisnis.</p>
@@ -30,7 +29,7 @@ export default function AboutPage() {
         <div className="cta">
           <h2>Bekerja sama dengan kami</h2>
           <p>Hubungi kami via WhatsApp dan ceritakan kebutuhan Anda.</p>
-          <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a>
+          <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn">Chat WhatsApp</a>
         </div>
       </main>
       <Footer />

@@ -16,12 +16,11 @@ export default function ContactPage() {
     <>
       <Header />
       <main className="wrap">
-        <p className="breadcrumbs"><Link href="/">Beranda</Link> / Kontak</p>
         <section>
           <h1>Hubungi Nopee Project</h1>
           <p>Berlokasi di {LOCATION}.</p>
           <p>Cara tercepat menghubungi kami adalah WhatsApp. Ceritakan kebutuhan Anda dan kami akan membalas dengan langkah selanjutnya.</p>
-          <p><a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn btn-wa">Chat WhatsApp</a></p>
+          <p><a href={WA_URL} target="_blank" rel="noopener noreferrer" className="btn">Chat WhatsApp</a></p>
         </section>
         <section>
           <h2>Kirim pesan</h2>
